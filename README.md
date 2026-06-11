@@ -10,6 +10,9 @@ Built for the **OPN Chain Builder's Programme — Season 1**
 **financial primitive** other teams build on top of, while also shipping a
 yield product, a liquidity tool, and a purpose-built AMM in one stack.
 
+> **🔗 Live demo:** https://opnfi.vercel.app — connect a wallet on OPN Testnet (chainId 984) and try it.
+> **📜 Contracts:** all 8 deployed and source-verified on the [OPN explorer](#deployed-contracts-opn-testnet--chainid-984).
+
 ## Why it matters for OPN Chain
 
 A new chain needs a base interest-rate market. OPNfi provides it permissionlessly:
