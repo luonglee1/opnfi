@@ -1,0 +1,21 @@
+{
+  "name": "opnfi",
+  "version": "0.1.0",
+  "description": "OPNfi - Yield tokenization, fixed-rate primitives and a PT/SY AMM for OPN Chain",
+  "license": "MIT",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:testnet": "hardhat run scripts/deploy.js --network opnTestnet",
+    "seed:testnet": "hardhat run scripts/seed.js --network opnTestnet",
+    "demo": "hardhat run scripts/demo.js"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.10"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.2",
+    "dotenv": "^16.4.5"
+  }
+}

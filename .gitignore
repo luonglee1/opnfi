@@ -1,0 +1,20 @@
+node_modules
+.env
+.env.*.local
+cache
+artifacts
+typechain-types
+coverage
+coverage.json
+*.log
+.DS_Store
+Thumbs.db
+
+# Next.js frontend
+frontend/.next
+frontend/out
+frontend/node_modules
+frontend/tsconfig.tsbuildinfo
+
+# Local deployment records (keep testnet ones if you want them tracked)
+deployments/hardhat-*.json
